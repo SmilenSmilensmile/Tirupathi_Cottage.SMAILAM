@@ -25,3 +25,8 @@
 .map-help{font-size:11px!important;color:#778176!important;margin-top:10px}
 .mobilebar{grid-template-columns:1fr 1fr 1fr}
 .mobilebar a:last-child{background:#dfc47e;color:#173b2d}
+
+/* Nearby landmarks in the location section */
+.location-highlights{list-style:disc;padding-left:21px;margin:14px 0 18px;color:#526257;font-size:13px;line-height:1.9}
+.location-highlights li{padding-left:3px;margin:3px 0}
+.location-highlights strong{color:#20372c}
