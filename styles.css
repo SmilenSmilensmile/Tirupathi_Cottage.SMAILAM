@@ -18,3 +18,10 @@
 .faq-list summary{cursor:pointer;font-weight:700;color:#294333}
 .faq-list details p{font-size:13px;color:#657267;margin:10px 0 0}
 @media(max-width:700px){.enquiry{grid-template-columns:1fr;padding:52px 20px;gap:24px}.enquiry-form{padding:18px}.faq{padding:52px 20px}nav a[href="#enquiry"]{display:none}}
+
+/* Exact Google Maps location emphasis */
+.location-address{font-size:15px!important;line-height:1.8;color:#20372c!important;background:#f8f4e9;border-left:3px solid #b99a50;padding:12px 15px;border-radius:0 6px 6px 0}
+.directions-btn{min-height:52px;font-size:13px;box-shadow:0 6px 18px #8c713322}
+.map-help{font-size:11px!important;color:#778176!important;margin-top:10px}
+.mobilebar{grid-template-columns:1fr 1fr 1fr}
+.mobilebar a:last-child{background:#dfc47e;color:#173b2d}
