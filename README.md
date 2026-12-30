@@ -8,6 +8,7 @@ Responsive static website using the owner's real uploaded property photos.
 - Tiruvannamalai, Tamil Nadu
 - Phone: +91 75984 30544
 - AC and Non-AC room categories
+- 24-hour hot water
 - Direct phone and WhatsApp enquiries
 - Google Maps: https://maps.app.goo.gl/NKCoRJRMCF7vN75HA
 
