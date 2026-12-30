@@ -30,3 +30,10 @@
 .location-highlights{list-style:disc;padding-left:21px;margin:14px 0 18px;color:#526257;font-size:13px;line-height:1.9}
 .location-highlights li{padding-left:3px;margin:3px 0}
 .location-highlights strong{color:#20372c}
+
+/* Hero landmark distance bullets */
+.hero-distance-list{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;padding:0;margin:22px 0 4px;max-width:650px}
+.hero-distance-list li{display:flex;flex-direction:column;gap:3px;padding:11px 12px;border:1px solid #547060;border-radius:6px;background:#1a4737}
+.hero-distance-list li strong{font:700 18px "DM Sans",Arial,sans-serif;color:#e3c77e}
+.hero-distance-list li span{font-size:11px;line-height:1.35;color:#f4f0df}
+@media(max-width:650px){.hero-distance-list{grid-template-columns:1fr;gap:7px;margin:17px 0}.hero-distance-list li{flex-direction:row;align-items:center;gap:12px;padding:9px 11px}.hero-distance-list li strong{min-width:48px;font-size:16px}.hero-distance-list li span{font-size:11px}}
