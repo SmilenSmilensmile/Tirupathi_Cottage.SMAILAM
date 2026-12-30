@@ -10,6 +10,7 @@ Responsive static website using the owner's real uploaded property photos.
 - AC and Non-AC room categories
 - 24-hour hot water
 - Direct phone and WhatsApp enquiries
+- Nearby landmarks (as supplied by the property): approximately 500 metres from Arunachaleswarar Temple, Tiruvannamalai Railway Station and Tiruvannamalai Bus Stand
 - Google Maps: https://maps.app.goo.gl/NKCoRJRMCF7vN75HA
 
 ## Recommended hosting: Vercel + GitHub
